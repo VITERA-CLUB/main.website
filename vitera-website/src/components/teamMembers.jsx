@@ -177,13 +177,13 @@ const teams = [
       {
         name: 'Bhramari Budhalakoti',
         role: 'Core Member',
-        img: '/images/Our Team/PR & Outreach Team/bhramari-budhalakoti.jpg',
+        img: '/images/Our Team/PR & Outreach Team/bhramari-budhalakoti.png',
         linkedin: '#'
       },
       {
         name: 'Ravi Kumar',
         role: 'Core Member',
-        img: '/images/Our Team/PR & Outreach Team/ravi-kumar.jpg',
+        img: '/images/Our Team/PR & Outreach Team/ravi-kumar.png',
         linkedin: '#'
       },
       {
