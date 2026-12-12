@@ -69,7 +69,7 @@ const teams = [
       {
         name: 'Yash Kumar Suman',
         role: 'Core Member',
-        img: '/images/Our Team/Tech Team/yash-suman.jpg',
+        img: '/images/Our Team/Tech Team/yash-suman.png',
         linkedin: '#'
       },
       {
@@ -165,7 +165,7 @@ const teams = [
       {
         name: 'Himanshu Saurabh',
         role: 'Core Member',
-        img: '/images/Our Team/PR & Outreach Team/himanshu-saurabh.jpg',
+        img: '/images/Our Team/PR & Outreach Team/himanshu-saurabh.png',
         linkedin: '#'
       },
       {
@@ -333,13 +333,13 @@ const teams = [
       {
         name: 'Anvesha Agrawal',
         role: 'Core Member',
-        img: '/images/Our Team/Event Mgmt Team/anvesha-agrawal.jpg',
+        img: '/images/Our Team/Event Mgmt Team/anvesha-agrawal.png',
         linkedin: '#'
       },
       {
         name: 'Aadya Lahariya',
         role: 'Core Member',
-        img: '/images/Our Team/Event Mgmt Team/aadya-lahariya.jpg',
+        img: '/images/Our Team/Event Mgmt Team/aadya-lahariya.jpeg',
         linkedin: '#'
       },
       {
@@ -351,7 +351,7 @@ const teams = [
       {
         name: 'Pratyush',
         role: 'Core Member',
-        img: '/images/Our Team/Event Mgmt Team/pratyush.jpg',
+        img: '/images/Our Team/Event Mgmt Team/pratyush.jpeg',
         linkedin: '#'
       },
       {
@@ -369,7 +369,7 @@ const teams = [
       {
         name: 'Siddharth Sharma',
         role: 'Core Member',
-        img: '/images/Our Team/Event Mgmt Team/siddharth-sharma.jpg',
+        img: '/images/Our Team/Event Mgmt Team/siddharth-sharma.png',
         linkedin: '#'
       },
       {
@@ -387,7 +387,7 @@ const teams = [
       {
         name: 'Piyush Kr Thakur',
         role: 'Core Member',
-        img: '/images/Our Team/Event Mgmt Team/piyush-thakur.jpg',
+        img: '/images/Our Team/Event Mgmt Team/piyush-thakur.png',
         linkedin: '#'
       },
       {
@@ -453,7 +453,7 @@ const teams = [
       {
         name: 'Akshat Mujmer',
         role: 'Core Member',
-        img: '/images/Our Team/Design Team/akshat-mujmer.jpg',
+        img: '/images/Our Team/Design Team/akshat-mujmer.jpeg',
         linkedin: '#'
       },
       {
@@ -465,7 +465,7 @@ const teams = [
       {
         name: 'Bhavya Bhardwaj',
         role: 'Core Member',
-        img: '/images/Our Team/Design Team/bhavya-bhardwaj.jpg',
+        img: '/images/Our Team/Design Team/bhavya-bhardwaj.jpeg',
         linkedin: '#'
       },
       {
@@ -513,13 +513,13 @@ const teams = [
       {
         name: 'Anay Jain',
         role: 'Core Member',
-        img: '/images/Our Team/Social Media/anay-jain.jpg',
+        img: '/images/Our Team/Social Media/anay-jain.jpeg',
         linkedin: '#'
       },
       {
         name: 'Nupur Sabnani',
         role: 'Core Member',
-        img: '/images/Our Team/Social Media/nupur-sabnani.jpg',
+        img: '/images/Our Team/Social Media/nupur-sabnani.jpeg',
         linkedin: '#'
       },
       {
@@ -543,13 +543,13 @@ const teams = [
       {
         name: 'Daksh Harwani',
         role: 'Core Member',
-        img: '/images/Our Team/Social Media/daksh-harwani.jpg',
+        img: '/images/Our Team/Social Media/daksh-harwani.jpeg',
         linkedin: '#'
       },
       {
         name: 'Aditi Pandey',
         role: 'Core Member',
-        img: '/images/Our Team/Social Media/aditi-pandey.jpg',
+        img: '/images/Our Team/Social Media/aditi-pandey.png',
         linkedin: '#'
       },
       {
@@ -627,7 +627,7 @@ const teams = [
       {
         name: 'Himakshi Sharma',
         role: 'Core Member',
-        img: '/images/Our Team/Content Team/himakshi-sharma.jpg',
+        img: '/images/Our Team/Content Team/himakshi-sharma.png',
         linkedin: '#'
       },
       {
@@ -645,7 +645,7 @@ const teams = [
       {
         name: 'A Pragya Sharma',
         role: 'Core Member',
-        img: '/images/Our Team/Content Team/pragya-sharma.jpg',
+        img: '/images/Our Team/Content Team/pragya-sharma.png',
         linkedin: '#'
       },
       {
