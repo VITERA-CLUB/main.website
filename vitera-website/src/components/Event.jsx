@@ -139,8 +139,16 @@ TRAILBLAZERS QUESTS proved that social awareness can be engaging, playful, and t
       bannerPath: "/images/Events_Pics/Operation Black Market/poster.jpg",
       keyWords: ["Syndicates"],
       date: "September 3, 2026",
-      imagesStrip1: ["/images/Events_Pics/Operation Black Market/poster.jpg"],
-      imagesStrip2: [],
+      imagesStrip1: ["/images/Events_Pics/Operation Black Market/poster.jpg",
+        "/images/Events_Pics/Operation Black Market/1.jpeg",
+        "/images/Events_Pics/Operation Black Market/2.jpeg",
+        "/images/Events_Pics/Operation Black Market/3.jpeg",
+      ],
+      imagesStrip2: [
+        "/images/Events_Pics/Operation Black Market/4.jpeg",
+        "/images/Events_Pics/Operation Black Market/5.jpeg",
+        "/images/Events_Pics/Operation Black Market/6.jpeg",
+      ],
       featured: true,
       registrationLink: "https://docs.google.com/forms/d/e/1FAIpQLSc10RLN4TGmHxvfU-tqKMEzjYfWQpq4H1Mw3qyVNnzCVV-YXA/viewform", // Add actual link
       isOngoing: false
