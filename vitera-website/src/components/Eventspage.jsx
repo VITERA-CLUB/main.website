@@ -81,7 +81,12 @@ function EventsPage() {
         <div className="event-images">
           <div className="scroll-strip scroll-strip-1">
             {imagesStrip1.map((img, idx) => (
-              <SmartImage key={idx} src={img} alt={`Event img ${idx + 1}`} />
+              <SmartImage
+                key={idx}
+                src={img}
+                alt={`Event img ${idx + 1}`}
+                loading={idx === 0 ? 'eager' : 'lazy'}
+              />
             ))}
           </div>
           <div className="scroll-strip scroll-strip-2">

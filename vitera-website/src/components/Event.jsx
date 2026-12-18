@@ -136,18 +136,18 @@ TRAILBLAZERS QUESTS proved that social awareness can be engaging, playful, and t
       id: 4,
       name: "Operation Black Market",
       description: "Operation Black Market is an immersive, strategy-based team event set in a fictional world where the global economy has collapsed and underground trading syndicates compete to build the most powerful black-market empire before the government shuts them down. Each team represents a syndicate that must earn the highest amount of fake currency by completing challenges, solving puzzles, negotiating deals, trading resources and making smart strategic decisions.",
-      bannerPath: "/images/Events_Pics/Operation Black Market/poster.jpg",
+      bannerPath: "/images/Events_Pics/Operation%20Black%20Market/poster.jpg",
       keyWords: ["Syndicates"],
       date: "September 3, 2026",
-      imagesStrip1: ["/images/Events_Pics/Operation Black Market/poster.jpg",
-        "/images/Events_Pics/Operation Black Market/1.jpeg",
-        "/images/Events_Pics/Operation Black Market/2.jpeg",
-        "/images/Events_Pics/Operation Black Market/3.jpeg",
+      imagesStrip1: ["/images/Events_Pics/Operation%20Black%20Market/b1.jpg",
+        "/images/Events_Pics/Operation%20Black%20Market/poster.jpg",
+        "/images/Events_Pics/Operation%20Black%20Market/b2.jpg",
+        "/images/Events_Pics/Operation%20Black%20Market/b3.png",
       ],
       imagesStrip2: [
-        "/images/Events_Pics/Operation Black Market/4.jpeg",
-        "/images/Events_Pics/Operation Black Market/5.jpeg",
-        "/images/Events_Pics/Operation Black Market/6.jpeg",
+        "/images/Events_Pics/Operation%20Black%20Market/b4.jpg",
+        "/images/Events_Pics/Operation%20Black%20Market/b5.jpg",
+        "/images/Events_Pics/Operation%20Black%20Market/b6.jpg",
       ],
       featured: true,
       registrationLink: "https://docs.google.com/forms/d/e/1FAIpQLSc10RLN4TGmHxvfU-tqKMEzjYfWQpq4H1Mw3qyVNnzCVV-YXA/viewform", // Add actual link
@@ -713,7 +713,7 @@ TRAILBLAZERS QUESTS proved that social awareness can be engaging, playful, and t
                     </div>
                     
                     <h3 className="event-name">{event.name}</h3>
-                    <p className="event-description">{event.desc}</p>
+                    <p className="event-description">{event.description}</p>
                   </div>
                   
                   <div className="event-actions">

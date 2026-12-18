@@ -83,12 +83,15 @@
 /* Images styling */
 .scroll-strip img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: auto;
+  aspect-ratio: auto;
   border-radius: 14px;
-  object-fit: cover;
+  object-fit: contain;
+  flex-shrink: 0;
   user-select: none;
   pointer-events: none;
   box-shadow: 0 10px 24px rgba(255, 92, 0, 0.4);
+
 }
 
 /* Scroll animations */
