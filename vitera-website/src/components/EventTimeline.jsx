@@ -105,11 +105,19 @@ Design for Good represents Vitera's commitment to empowering students to become 
     id: 4,
     name: "Operation Black Market",
     description: "Operation Black Market is an immersive, strategy-based team event set in a fictional world where the global economy has collapsed and underground trading syndicates compete to build the most powerful black-market empire before the government shuts them down. Each team represents a syndicate that must earn the highest amount of fake currency by completing challenges, solving puzzles, negotiating deals, trading resources and making smart strategic decisions.",
-    bannerPath: "/images/Events_Pics/Operation Black Market/poster.jpg", // replace with an actual placeholder image in public/images
+    bannerPath: "/images/Events_Pics/Operation%20Black%20Market/poster.jpg", // replace with an actual placeholder image in public/images
     keyWords: ["Syndicates"],
     date: "September 3, 2026",
-    imagesStrip1: ["/images/Events_Pics/Operation Black Market/poster.jpg"],
-    imagesStrip2: [],
+    imagesStrip1: [
+      "/images/Events_Pics/Operation%20Black%20Market/b1.jpg",
+      "/images/Events_Pics/Operation%20Black%20Market/poster.jpg",
+      "/images/Events_Pics/Operation%20Black%20Market/b2.jpg",
+      "/images/Events_Pics/Operation%20Black%20Market/b3.png",],
+    imagesStrip2: [
+      "/images/Events_Pics/Operation%20Black%20Market/b4.jpg",
+      "/images/Events_Pics/Operation%20Black%20Market/b5.jpg",
+      "/images/Events_Pics/Operation%20Black%20Market/b6.jpg",
+    ],
     featured: true,
     registrationLink: "https://docs.google.com/forms/d/e/1FAIpQLSc10RLN4TGmHxvfU-tqKMEzjYfWQpq4H1Mw3qyVNnzCVV-YXA/viewform",
     isOngoing: false
