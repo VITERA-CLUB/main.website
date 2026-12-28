@@ -84,6 +84,20 @@
   border-color: var(--primary);
 }
 
+.team-members-section .member-card.member-left {
+  opacity: 0.55;
+  filter: grayscale(60%);
+}
+
+.team-members-section .member-card.member-left:hover {
+  opacity: 0.8;
+  filter: grayscale(25%);
+}
+
+.team-members-section .member-card.member-left .member-role {
+  color: rgba(255, 92, 0, 0.8);
+}
+
 .team-members-section .member-image-wrapper {
   position: relative;
   width: 100%;

@@ -10,23 +10,24 @@ const teams = [
         name: 'Prashant Kaundal',
         role: 'President',
         img: '/images/Our Team/Panel/prashant.webp',
-        linkedin: 'https://wa.me/+919317104238'
+        whatsapp: 'https://wa.me/+919317104238'
       },
       {
         name: 'Anoushka Bakshi',
         role: 'Vice-President',
         img: '/images/Our Team/Panel/anoushka.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Amishi Arora',
         role: 'Chairperson',
         img: '/images/Our Team/Panel/amishi.jpg',
-        linkedin: 'https://www.instagram.com/amishi_._?igsh=aGZia2M4eG1rY3Fy'
+        linkedin: 'https://in.linkedin.com/in/amishi-arora-9a765b40a'
       },
       {
         name: 'Deeksha Bhojwani',
         role: 'General Secretary',
+        left: true,
         img: '/images/Our Team/Panel/deeksha.jpg',
         linkedin: 'https://www.linkedin.com/in/deekshabhojwani'
       },
@@ -56,13 +57,14 @@ const teams = [
       },
       {
         name: 'Jaiyansh Dhaulakhandi',
-        role: 'Co-Lead',
+        role: 'Technical Co-Lead',
         img: '/images/Our Team/Tech Team/jaiyansh-dhaulakhandi.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Amogh Patel',
         role: 'Technical Co-Lead',
+        left: true,
         img: '/images/Our Team/Tech Team/amogh.jpg',
         linkedin: 'https://www.linkedin.com/in/amogh-patel-42a261307'
       },
@@ -70,19 +72,19 @@ const teams = [
         name: 'Yash Kumar Suman',
         role: 'Core Member',
         img: '/images/Our Team/Tech Team/yash-suman.png',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Aman Kumar Gupta',
         role: 'Core Member',
         img: '/images/Our Team/Tech Team/aman-gupta.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Abhinav Mishra',
         role: 'Core Member',
         img: '/images/Our Team/Tech Team/abhinav-mishra.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Anindita Pattanayak',
@@ -94,13 +96,13 @@ const teams = [
         name: 'Gaurav Tiwari',
         role: 'Core Member',
         img: '/images/Our Team/Tech Team/gaurav-tiwari.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Ashutosh Pratap Singh',
         role: 'Core Member',
         img: '/images/Our Team/Tech Team/ashutosh-singh.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Anvesha Srivastava',
@@ -116,13 +118,13 @@ const teams = [
     members: [
       {
         name: 'Sanjam Lakhani',
-        role: 'Lead',
+        role: 'PR & Outreach Lead',
         img: '/images/Our Team/PR & Outreach Team/Sanjam.jpeg',
         linkedin: 'https://www.linkedin.com/in/sanjam-lakhani-87ab39354?utm_source=share_via&utm_content=profile&utm_medium=member_ios'
       },
       {
         name: 'Shreyash Shadhian',
-        role: 'Co-Lead',
+        role: 'PR & Outreach Co-Lead',
         img: '/images/Our Team/PR & Outreach Team/shreyash.jpg',
         linkedin: 'https://www.linkedin.com/in/shreyash-shadhian-09a263328/'
       },
@@ -130,13 +132,13 @@ const teams = [
         name: 'Bhupendra Mewara',
         role: 'Core Member',
         img: '/images/Our Team/PR & Outreach Team/bhupendra-mewara.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Rajat Raj Agrawal',
         role: 'Core Member',
         img: '/images/Our Team/PR & Outreach Team/rajat-agrawal.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Vethra M',
@@ -148,13 +150,13 @@ const teams = [
         name: 'Tejal Sharma',
         role: 'Core Member',
         img: '/images/Our Team/PR & Outreach Team/tejal-sharma.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Shreya',
         role: 'Core Member',
         img: '/images/Our Team/PR & Outreach Team/shreya.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Riddhi Garg',
@@ -166,43 +168,43 @@ const teams = [
         name: 'Himanshu Saurabh',
         role: 'Core Member',
         img: '/images/Our Team/PR & Outreach Team/himanshu-saurabh.png',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Samiksha Bhagat',
         role: 'Core Member',
         img: '/images/Our Team/PR & Outreach Team/samiksha-bhagat.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Bhramari Budhalakoti',
         role: 'Core Member',
         img: '/images/Our Team/PR & Outreach Team/bhramari-budhalakoti.png',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Ravi Kumar',
         role: 'Core Member',
         img: '/images/Our Team/PR & Outreach Team/ravi-kumar.png',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Gatik Kharbanda',
         role: 'Core Member',
         img: '/images/Our Team/PR & Outreach Team/gatik-kharbanda.jpg',
-        linkedin: '#'
+        instagram: 'https://www.instagram.com/mainly_gatik'
       },
       {
         name: 'Harshit Manshani',
         role: 'Core Member',
         img: '/images/Our Team/PR & Outreach Team/harshit-manshani.jpg',
-        linkedin: '#'
+        instagram: 'https://www.instagram.com/harshitmanshanii'
       },
       {
         name: 'Samriddhi Shrivastava',
         role: 'Core Member',
         img: '/images/Our Team/PR & Outreach Team/samriddhi-shrivastava.jpg',
-        linkedin: '#'
+        instagram: 'https://www.instagram.com/samriddhi_58'
       },
       {
         name: 'Ankshit Dey',
@@ -236,51 +238,51 @@ const teams = [
     members: [
       {
         name: 'Harsh Puri Goswami',
-        role: 'Lead',
+        role: 'Photography Lead',
         img: '/images/Our Team/Photography Team/Harsh.jpg',
         linkedin: 'https://www.linkedin.com/in/harsh-puri-goswami-5a654b334?utm_source=share_via&utm_content=profile&utm_medium=member_android'
       },
       {
         name: 'Rachit Rushil Paul',
-        role: 'Co-Lead',
+        role: 'Photography Co-Lead',
         img: '/images/Our Team/Photography Team/rachit.jpeg',
         linkedin: 'https://in.linkedin.com/in/rachit-paul-420723333'
       },
       {
-        name: 'Vedant',
+        name: 'Vedant Kumar',
         role: 'Core Member',
         img: '/images/Our Team/Photography Team/vedant.jpg',
-        linkedin: '#'
+        instagram: 'https://www.instagram.com/vedant_choudhary10'
       },
       {
         name: 'Saggurti Vivek Raghu',
         role: 'Core Member',
         img: '/images/Our Team/Photography Team/saggurti-raghu.jpg',
-        linkedin: '#'
+        linkedin: 'https://www.linkedin.com/in/vivek-raghu-saggurti-1b36a13a0/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B8Mpxb0KkSMeGNR3P%2Fqvj6w%3D%3D'
       },
       {
         name: 'Subhang Mishra',
         role: 'Core Member',
         img: '/images/Our Team/Photography Team/subhang-mishra.jpg',
-        linkedin: '#'
+        instagram: 'https://www.instagram.com/subhang_mishr.a'
       },
       {
         name: 'Suryansh Pratap Singh',
         role: 'Core Member',
         img: '/images/Our Team/Photography Team/suryansh-singh.jpg',
-        linkedin: '#'
+        linkedin: 'https://www.linkedin.com/in/suryansh-pratap-singh-6775043ba'
       },
       {
         name: 'Eliza Khan',
         role: 'Core Member',
         img: '/images/Our Team/Photography Team/eliza-khan.jpg',
-        linkedin: '#'
+        instagram: 'https://www.instagram.com/_elizaa1104_'
       },
       {
         name: 'Kunal Parihar',
         role: 'Core Member',
         img: '/images/Our Team/Photography Team/kunal-parihar.jpg',
-        linkedin: '#'
+        linkedin: 'https://www.linkedin.com/in/kunal-parihar-96ba9a425'
       },
       {
         name: 'Md Jahiruddin Ahmed',
@@ -302,13 +304,13 @@ const teams = [
     members: [
       {
         name: 'Mekhla Singh',
-        role: 'Lead',
+        role: 'Event Lead',
         img: '/images/Our Team/Event Mgmt Team/mekhla.jpg',
         linkedin: 'https://www.linkedin.com/in/mekhla-singh-621426277/'
       },
       {
         name: 'P Laxmi Srivastava',
-        role: 'Co-Lead',
+        role: 'Event Co-Lead',
         img: '/images/Our Team/Event Mgmt Team/laxmi.png',
         linkedin: 'https://www.linkedin.com/in/plaxmi-srivastava-987704379'
       },
@@ -316,79 +318,73 @@ const teams = [
         name: 'Anshika Kumari',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/anshika-kumari.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Vedant Khandelwal',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/vedant-khandelwal.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Sakshi Leelani',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/sakshi-leelani.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Anvesha Agrawal',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/anvesha-agrawal.png',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Aadya Lahariya',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/aadya-lahariya.jpeg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Risha',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/risha.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Pratyush',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/pratyush.jpeg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Samriddhi Jha',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/samriddhi-jha.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Aman Kumar',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/aman-kumar.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Siddharth Sharma',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/siddharth-sharma.png',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Deepanshu Kumar',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/deepanshu-kumar.jpg',
-        linkedin: '#'
-      },
-      {
-        name: 'Kumari Shikha Kushwaha',
-        role: 'Core Member',
-        img: '/images/Our Team/Event Mgmt Team/shikha-kushwaha.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Piyush Kr Thakur',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/piyush-thakur.png',
-        linkedin: '#'
+        instagram: 'https://www.instagram.com/piyushx.x'
       },
       {
         name: 'Akriti Kumari',
@@ -399,14 +395,14 @@ const teams = [
       {
         name: 'Shrishty Priya',
         role: 'Core Member',
-        img: '/images/Our Team/Event Mgmt Team/shristhy.jpg',
+        img: '/images/Our Team/Event Mgmt Team/shrishty.jpg',
         linkedin: 'https://www.linkedin.com/in/shrishty-priya-86943b369/'
       },
       {
         name: 'Tanisha Bariar',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/tanisha.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Pranshu Pedgaonkar',
@@ -434,19 +430,20 @@ const teams = [
     members: [
       {
         name: 'Tanishqa Sanjay Dange',
-        role: 'Lead',
+        role: 'Design Lead',
         img: '/images/Our Team/Design Team/Tanishqa.jpg',
         linkedin: 'https://www.linkedin.com/in/tanishqa-dange-2498b1368?utm_source=share_via&utm_content=profile&utm_medium=member_android'
       },
       {
         name: 'Bithol Satapathy',
-        role: 'Lead',
+        role: 'Design Lead',
+        left: true,
         img: '/images/Our Team/Design Team/bithol.png',
         linkedin: 'https://www.linkedin.com/in/bithol-satapathy-3aaa99321?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app'
       },
       {
         name: 'Bhosale Veerashree Prashantrao',
-        role: 'Co-Lead',
+        role: 'Design Co-Lead',
         img: '/images/Our Team/Design Team/bhosale.jpg',
         linkedin: 'https://www.linkedin.com/in/veerashri-bhosale-34581a324'
       },
@@ -454,24 +451,24 @@ const teams = [
         name: 'Akshat Mujmer',
         role: 'Core Member',
         img: '/images/Our Team/Design Team/akshat-mujmer.jpeg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Knishka Kumari',
         role: 'Core Member',
         img: '/images/Our Team/Design Team/knishka-kumari.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Bhavya Bhardwaj',
         role: 'Core Member',
         img: '/images/Our Team/Design Team/bhavya-bhardwaj.jpeg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Sehaj Jain',
         role: 'Core Member',
-        img: '/images/Our Team/Design Team/sahej.jpg',
+        img: '/images/Our Team/Design Team/sehaj.jpg',
         linkedin: 'https://www.linkedin.com/in/sehaj-jain-66a183310?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app'
       },
       {
@@ -500,13 +497,13 @@ const teams = [
     members: [
       {
         name: 'Rabhya Grover',
-        role: 'Lead',
+        role: 'Social Media Lead',
         img: '/images/Our Team/Social Media/rabhya.jpeg',
         linkedin: 'https://www.linkedin.com/in/rabhya-grover-9a552833a'
       },
       {
         name: 'Rishabh Nambiar',
-        role: 'Co-Lead',
+        role: 'Social Media Co-Lead',
         img: '/images/Our Team/Social Media/Rishabh.jpeg',
         linkedin: 'https://www.linkedin.com/in/rishabh-nambiar-59484b383?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app'
       },
@@ -514,55 +511,55 @@ const teams = [
         name: 'Anay Jain',
         role: 'Core Member',
         img: '/images/Our Team/Social Media/anay-jain.jpeg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Nupur Sabnani',
         role: 'Core Member',
         img: '/images/Our Team/Social Media/nupur-sabnani.jpeg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Shrishti Sirwani',
         role: 'Core Member',
         img: '/images/Our Team/Social Media/shrishti-sirwani.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Lehar Khemnani',
         role: 'Core Member',
         img: '/images/Our Team/Social Media/lehar-khemnani.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Prachi Mirchandani',
         role: 'Core Member',
         img: '/images/Our Team/Social Media/prachi-mirchandani.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Daksh Harwani',
         role: 'Core Member',
         img: '/images/Our Team/Social Media/daksh-harwani.jpeg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Aditi Pandey',
         role: 'Core Member',
         img: '/images/Our Team/Social Media/aditi-pandey.png',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Aaryesh Rahul Thorat',
         role: 'Core Member',
         img: '/images/Our Team/Social Media/aaryesh-thorat.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Aditya Kumar',
         role: 'Core Member',
         img: '/images/Our Team/Social Media/aditya-kumar.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Archita Shukla',
@@ -588,6 +585,12 @@ const teams = [
         img: '/images/Our Team/Social Media/Manya.webp',
         linkedin: 'https://www.linkedin.com/in/manya-gupta-367745407'
       },
+      {
+        name: 'Angel Belani',
+        role: 'Core Member',
+        img: '/images/Our Team/Social Media/angel-belani.jpg',
+        social: '#'
+      },
     ],
   },
   {
@@ -596,13 +599,13 @@ const teams = [
     members: [
       {
         name: 'Rudra Narayan Mishra',
-        role: 'Lead',
+        role: 'Content Lead',
         img: '/images/Our Team/Content Team/rudra.jpg',
         linkedin: 'https://www.linkedin.com/in/rudra-narayan-mishra-b9a727327?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app'
       },
       {
         name: 'Shreya Sahu',
-        role: 'Co-Lead',
+        role: 'Content Co-Lead',
         img: '/images/Our Team/Content Team/shreya.jpg',
         linkedin: 'https://www.linkedin.com/in/shreya-sahu-a247b0395'
       },
@@ -610,43 +613,49 @@ const teams = [
         name: 'Harshal Subhash Pawar',
         role: 'Core Member',
         img: '/images/Our Team/Content Team/harshal-pawar.jpg',
-        linkedin: '#'
+        instagram: 'https://www.instagram.com/_harsh_8478'
       },
       {
         name: 'Rohitashwa Pandey',
         role: 'Core Member',
         img: '/images/Our Team/Content Team/rohitashwa-pandey.jpg',
-        linkedin: '#'
+        linkedin: 'https://www.linkedin.com/in/rohitashwa-pandey-93405a3b2?utm_source=share_via&utm_content=profile&utm_medium=member_android'
       },
       {
         name: 'Aakarsha Parashar',
         role: 'Core Member',
         img: '/images/Our Team/Content Team/aakarsha-parashar.jpg',
-        linkedin: '#'
+        linkedin: 'https://www.linkedin.com/in/aakarsha-parashar-63a254378?utm_source=share_via&utm_content=profile&utm_medium=member_ios'
       },
       {
         name: 'Himakshi Sharma',
         role: 'Core Member',
         img: '/images/Our Team/Content Team/himakshi-sharma.png',
-        linkedin: '#'
+        linkedin: 'https://www.linkedin.com/in/himakshi-sharma-890040379'
       },
       {
         name: 'Apurva Arya',
         role: 'Core Member',
         img: '/images/Our Team/Content Team/apurva-arya.jpg',
-        linkedin: '#'
+        linkedin: 'https://www.linkedin.com/in/apurva-arya-35a914380'
       },
       {
         name: 'Ranveer Dutta',
         role: 'Core Member',
         img: '/images/Our Team/Content Team/ranveer-dutta.jpg',
-        linkedin: '#'
+        linkedin: 'https://www.linkedin.com/in/ranveer-dutta-28ab7a37a?utm_source=share_via&utm_content=profile&utm_medium=member_android'
       },
       {
         name: 'A Pragya Sharma',
         role: 'Core Member',
         img: '/images/Our Team/Content Team/pragya-sharma.png',
-        linkedin: '#'
+        linkedin: 'https://www.linkedin.com/in/a-pragya-sharma-ba8708372?utm_source=share_via&utm_content=profile&utm_medium=member_android'
+      },
+      {
+        name: 'Kumari Shikha Kushwaha',
+        role: 'Core Member',
+        img: '/images/Our Team/Event Mgmt Team/shikha-kushwaha.jpg',
+        linkedin: 'https://www.linkedin.com/in/shikha-kushwaha-a71977391/'
       },
       {
         name: 'Riya Shukla',
@@ -670,7 +679,7 @@ const teams = [
         name: 'Soumya Chouhan',
         role: 'Core Member',
         img: '/images/Our Team/Content Team/soumya.jpg',
-        linkedin: '#'
+        social: '#'
       },
       {
         name: 'Tanisha Sharma',
@@ -682,31 +691,44 @@ const teams = [
   },
 ];
 
-const renderCard = (member, idx) => (
-  <a
-    key={idx}
-    href={member.linkedin || '#'}
-    target={member.linkedin && member.linkedin !== '#' ? '_blank' : undefined}
-    rel={member.linkedin && member.linkedin !== '#' ? 'noopener noreferrer' : undefined}
-    className="member-card"
-  >
-    <div className="member-image-wrapper">
-      <img
-        src={member.img}
-        alt={member.name}
-        className="member-image"
-        loading="lazy"
-      />
-      <div className="member-overlay">
-        <span className="view-profile">View Profile</span>
+const getSocialUrl = (member) =>
+  [member.whatsapp, member.instagram, member.linkedin, member.social].find(
+    (url) => url && url !== '#'
+  ) || null;
+
+const renderCard = (member, idx) => {
+  const displayRole =
+    member.left && !member.role.startsWith('Ex-')
+      ? `Ex-${member.role}`
+      : member.role;
+  const socialUrl = getSocialUrl(member);
+
+  return (
+    <a
+      key={idx}
+      href={socialUrl || '#'}
+      target={socialUrl ? '_blank' : undefined}
+      rel={socialUrl ? 'noopener noreferrer' : undefined}
+      className={`member-card${member.left ? ' member-left' : ''}`}
+    >
+      <div className="member-image-wrapper">
+        <img
+          src={member.img}
+          alt={member.name}
+          className="member-image"
+          loading="lazy"
+        />
+        <div className="member-overlay">
+          <span className="view-profile">View Profile</span>
+        </div>
       </div>
-    </div>
-    <div className="member-info">
-      <h3 className="member-name">{member.name}</h3>
-      <p className="member-role">{member.role}</p>
-    </div>
-  </a>
-);
+      <div className="member-info">
+        <h3 className="member-name">{member.name}</h3>
+        <p className="member-role">{displayRole}</p>
+      </div>
+    </a>
+  );
+};
 
 const TeamMembers = () => {
   const [selectedTeam, setSelectedTeam] = useState('panel-team');
@@ -740,7 +762,9 @@ const TeamMembers = () => {
               className={`team-section ${selectedTeam === team.id ? 'active' : ''}`}
             >
               <div className="members-grid">
-                {team.members.map((member, idx) => renderCard(member, idx))}
+                {[...team.members]
+                  .sort((a, b) => Number(Boolean(a.left)) - Number(Boolean(b.left)))
+                  .map((member, idx) => renderCard(member, idx))}
               </div>
             </div>
           ))}

@@ -55,8 +55,17 @@ const EventsSection = () => {
       bannerPath: "/images/Events_Pics/The-House-of-Royals/poster.jpeg",
       keyWords: ["FashionShow", "DJ-Party"],
       date: "February 27, 2026",
-      imagesStrip1: [],
-      imagesStrip2: [],
+      imagesStrip1: [
+        "/images/Events_Pics/The-House-of-Royals/poster.jpeg",
+        "/images/Events_Pics/The-House-of-Royals/v1.jpeg",
+        "/images/Events_Pics/The-House-of-Royals/v2.jpeg",
+        "/images/Events_Pics/The-House-of-Royals/v3.jpeg",
+      ],
+      imagesStrip2: [
+        "/images/Events_Pics/The-House-of-Royals/v4.jpeg",
+        "/images/Events_Pics/The-House-of-Royals/v5.jpeg",
+        "/images/Events_Pics/The-House-of-Royals/v6.jpeg",
+      ],
       featured: true,
       registrationLink: "https://forms.gle/5RuRtvWPANtHfcQj9", // Add actual link
       isOngoing: false
@@ -123,12 +132,17 @@ TRAILBLAZERS QUESTS proved that social awareness can be engaging, playful, and t
       imagesStrip1: [
         "/images/Events_Pics/Trailblazers/6.jpeg",
         "/images/Events_Pics/Trailblazers/7.jpeg",
-        "/images/Events_Pics/Trailblazers/8.jpeg"
+        "/images/Events_Pics/Trailblazers/8.jpeg",
+        "/images/Events_Pics/Trailblazers/9.jpeg",
+        "/images/Events_Pics/Trailblazers/10.jpeg",
+        "/images/Events_Pics/Trailblazers/11.jpeg",
       ],
       imagesStrip2: [
         "/images/Events_Pics/Trailblazers/5.jpeg",
         "/images/Events_Pics/Trailblazers/4.jpeg",
-        "/images/Events_Pics/Trailblazers/3.jpeg"
+        "/images/Events_Pics/Trailblazers/3.jpeg",
+        "/images/Events_Pics/Trailblazers/2.webp",
+        "/images/Events_Pics/Trailblazers/12.jpeg",
       ],
       featured: false
     },
@@ -160,8 +174,17 @@ TRAILBLAZERS QUESTS proved that social awareness can be engaging, playful, and t
       bannerPath: "/images/coming.jpg",
       keyWords: ["TBA"],
       date: "TBA",
-      imagesStrip1: [],
-      imagesStrip2: [],
+      imagesStrip1: [
+        "/images/Events_Pics/The-House-of-Royals/poster.jpeg",
+        "/images/Events_Pics/The-House-of-Royals/v1.jpeg",
+        "/images/Events_Pics/The-House-of-Royals/v2.jpeg",
+        "/images/Events_Pics/The-House-of-Royals/v3.jpeg",
+      ],
+      imagesStrip2: [
+        "/images/Events_Pics/The-House-of-Royals/v4.jpeg",
+        "/images/Events_Pics/The-House-of-Royals/v5.jpeg",
+        "/images/Events_Pics/The-House-of-Royals/v6.jpeg",
+      ],
       featured: false
     }
   ];

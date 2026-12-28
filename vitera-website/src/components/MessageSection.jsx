@@ -35,7 +35,7 @@ const teamMessages = [
   {
     img: '/images/Our Team/Panel/deeksha.jpg',
     name: 'Deeksha Bhojwani',
-    occupation: 'General Secretary',
+    occupation: 'Ex-General Secretary',
     message: 'I ensure smooth planning and communication so that every Vitera initiative is structured, impactful, and well-executed.',
   },
   {

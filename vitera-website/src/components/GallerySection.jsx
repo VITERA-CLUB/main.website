@@ -16,7 +16,7 @@ const GallerySection = () => {
     { src: '/images/Events_Pics/The-House-of-Royals/v8.jpg', size: 'large' },
     { src: '/images/Events_Pics/The-House-of-Royals/v16.jpeg', size: 'tall' },
     { src: '/images/Events_Pics/The-House-of-Royals/v1.jpeg', size: 'small' },
-    { src: '/images/gallery/ 15.jpeg', size: 'small' },
+    { src: '/images/gallery/15.jpeg', size: 'small' },
     { src: '/images/gallery/5.webp', size: 'tall' },
     { src: '/images/Events_Pics/The-House-of-Royals/v13.jpg', size: 'large' },
     { src: '/images/Events_Pics/The-House-of-Royals/v6.jpeg', size: 'small' },
