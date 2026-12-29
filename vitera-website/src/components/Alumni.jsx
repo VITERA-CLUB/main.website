@@ -100,6 +100,102 @@ const Alumni = () => {
       exRole: "Content Team",
       image: "/images/alumni/navya.jpg"
     },
+    {
+      name: "Deeksha Bhojwani",
+      role: "Ex-General Secretary",
+      exRole: "Panel Team",
+      image: "/images/Our Team/Panel/deeksha.jpg"
+    },
+    {
+      name: "Amogh Patel",
+      role: "Ex-Technical Co-Lead",
+      exRole: "Technical Team",
+      image: "/images/Our Team/Tech Team/amogh.jpg"
+    },
+    {
+      name: "Md Jahiruddin Ahmed",
+      role: "Ex-Editor",
+      exRole: "Photography Team",
+      image: "/images/Our Team/Photography Team/jahiruddin.jpg"
+    },
+    {
+      name: "Atreyi Barma Majumder",
+      role: "Ex-Core Member",
+      exRole: "Photography Team",
+      image: "/images/Our Team/Photography Team/Atreyi.jpeg"
+    },
+    {
+      name: "Akriti Kumari",
+      role: "Ex-Core Member",
+      exRole: "Event Management Team",
+      image: "/images/Our Team/Event Mgmt Team/akriti.jpg"
+    },
+    {
+      name: "Shrishty Priya",
+      role: "Ex-Core Member",
+      exRole: "Event Management Team",
+      image: "/images/Our Team/Event Mgmt Team/shrishty.jpg"
+    },
+    {
+      name: "Adil Sukumar",
+      role: "Ex-Core Member",
+      exRole: "Event Management Team",
+      image: "/images/Our Team/Event Mgmt Team/adil.jpg"
+    },
+    {
+      name: "Bithol Satapathy",
+      role: "Ex-Design Lead",
+      exRole: "Design Team",
+      image: "/images/Our Team/Design Team/bithol.png"
+    },
+    {
+      name: "Bhosale Veerashree Prashantrao",
+      role: "Ex-Design Co-Lead",
+      exRole: "Design Team",
+      image: "/images/Our Team/Design Team/bhosale.jpg"
+    },
+    {
+      name: "Sehaj Jain",
+      role: "Ex-Core Member",
+      exRole: "Design Team",
+      image: "/images/Our Team/Design Team/sehaj.jpg"
+    },
+    {
+      name: "Archita Shukla",
+      role: "Ex-Core Member",
+      exRole: "Social Media Team",
+      image: "/images/Our Team/Social Media/archita.jpg"
+    },
+    {
+      name: "Kritika Aryan",
+      role: "Ex-Core Member",
+      exRole: "Social Media Team",
+      image: "/images/Our Team/Social Media/Kritika.jpg"
+    },
+    {
+      name: "Riya Shukla",
+      role: "Ex-Core Member",
+      exRole: "Content Team",
+      image: "/images/Our Team/Content Team/riya.jpg"
+    },
+    {
+      name: "Shilpi Kumari",
+      role: "Ex-Core Member",
+      exRole: "Content Team",
+      image: "/images/Our Team/Content Team/shilpi.jpg"
+    },
+    {
+      name: "Soumya Chouhan",
+      role: "Ex-Core Member",
+      exRole: "Content Team",
+      image: "/images/Our Team/Content Team/soumya.jpg"
+    },
+    {
+      name: "Tanisha Sharma",
+      role: "Ex-Core Member",
+      exRole: "Content Team",
+      image: "/images/Our Team/Content Team/tanisha.jpg"
+    },
   ];
 
   return (
