@@ -9,7 +9,7 @@ const teams = [
       {
         name: 'Prashant Kaundal',
         role: 'President',
-        img: '/images/Our Team/Panel/prashant.webp',
+        img: '/images/Our Team/Panel/prashant.jpeg',
         whatsapp: 'https://wa.me/+919317104238'
       },
       {
@@ -295,6 +295,12 @@ const teams = [
         linkedin: 'https://www.linkedin.com/in/plaxmi-srivastava-987704379'
       },
       {
+        name: 'Tanisha Bariar',
+        role: 'Core Member',
+        img: '/images/Our Team/Event Mgmt Team/tanisha.jpg',
+        social: '#'
+      },
+      {
         name: 'Anshika Kumari',
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/anshika-kumari.jpg',
@@ -365,12 +371,6 @@ const teams = [
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/piyush-thakur.png',
         instagram: 'https://www.instagram.com/piyushx.x'
-      },
-      {
-        name: 'Tanisha Bariar',
-        role: 'Core Member',
-        img: '/images/Our Team/Event Mgmt Team/tanisha.jpg',
-        social: '#'
       },
       {
         name: 'Pranshu Pedgaonkar',
