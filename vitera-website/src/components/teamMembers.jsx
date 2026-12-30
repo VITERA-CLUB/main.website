@@ -21,7 +21,7 @@ const teams = [
       {
         name: 'Amishi Arora',
         role: 'Chairperson',
-        img: '/images/Our Team/Panel/amishi.jpg',
+        img: '/images/Our Team/Panel/amishi.jpeg',
         linkedin: 'https://in.linkedin.com/in/amishi-arora-9a765b40a'
       },
       {
@@ -64,7 +64,7 @@ const teams = [
         name: 'Aman Kumar Gupta',
         role: 'Core Member',
         img: '/images/Our Team/Tech Team/aman-gupta.jpg',
-        social: '#'
+        linkedin: 'https://www.linkedin.com/in/aman-gupta-27350241a'
       },
       {
         name: 'Abhinav Mishra',
@@ -82,7 +82,7 @@ const teams = [
         name: 'Gaurav Tiwari',
         role: 'Core Member',
         img: '/images/Our Team/Tech Team/gaurav-tiwari.jpg',
-        social: '#'
+        linkedin: 'https://www.linkedin.com/in/notsogaurav'
       },
       {
         name: 'Ashutosh Pratap Singh',
@@ -95,6 +95,12 @@ const teams = [
         role: 'Core Member',
         img: '/images/Our Team/Tech Team/anvesha.jpg',
         linkedin: 'https://www.linkedin.com/in/anveshasrivastava'
+      },
+      {
+        name: 'Khushi Kumari',
+        role: 'Core Member',
+        img: '/images/Our Team/Tech Team/khushi-kumari.jpeg',
+        linkedin: 'https://www.linkedin.com/in/khushi-kumari-093677380'
       },
     ],
   },
@@ -154,7 +160,7 @@ const teams = [
         name: 'Himanshu Saurabh',
         role: 'Core Member',
         img: '/images/Our Team/PR & Outreach Team/himanshu-saurabh.png',
-        social: '#'
+        linkedin: 'https://www.linkedin.com/in/himanshu-saurabh-38515b381'
       },
       {
         name: 'Samiksha Bhagat',
@@ -297,8 +303,8 @@ const teams = [
       {
         name: 'Vedant Khandelwal',
         role: 'Core Member',
-        img: '/images/Our Team/Event Mgmt Team/vedant-khandelwal.jpg',
-        social: '#'
+        img: '/images/Our Team/Event Mgmt Team/vedant-khandelwal.jpeg',
+        instagram: 'https://www.instagram.com/vedantkhandelwal4444'
       },
       {
         name: 'Sakshi Leelani',
@@ -377,6 +383,13 @@ const teams = [
         role: 'Core Member',
         img: '/images/Our Team/Event Mgmt Team/Aditya.jpeg',
         linkedin: 'https://www.linkedin.com/in/aditya-agrawal-7a91a237a?utm_source=share_via&utm_content=profile&utm_medium=member_ios'
+      },
+      {
+        name: 'Kumari Shikha Kushwaha',
+        role: 'Core Member',
+        img: '/images/Our Team/Event Mgmt Team/shikha-kushwaha.jpg',
+        instagram: 'https://www.instagram.com/shikha.hahaha',
+        linkedin: 'https://www.linkedin.com/in/shikha-kushwaha-a71977391/'
       },
     ],
   },
@@ -516,6 +529,18 @@ const teams = [
         img: '/images/Our Team/Social Media/angel-belani.jpg',
         social: '#'
       },
+      {
+        name: 'Prasham Jain',
+        role: 'Core Member',
+        img: '/images/Our Team/Social Media/prasham-jain.jpeg',
+        instagram: 'https://www.instagram.com/prasham__parikh'
+      },
+      {
+        name: 'Shikhar Bhatia',
+        role: 'Core Member',
+        img: '/images/Our Team/Social Media/shikhar-bhatia.jpg',
+        instagram: 'https://www.instagram.com/sh1kh4rrrr'
+      },
     ],
   },
   {
@@ -575,12 +600,6 @@ const teams = [
         role: 'Core Member',
         img: '/images/Our Team/Content Team/pragya-sharma.png',
         linkedin: 'https://www.linkedin.com/in/a-pragya-sharma-ba8708372?utm_source=share_via&utm_content=profile&utm_medium=member_android'
-      },
-      {
-        name: 'Kumari Shikha Kushwaha',
-        role: 'Core Member',
-        img: '/images/Our Team/Event Mgmt Team/shikha-kushwaha.jpg',
-        linkedin: 'https://www.linkedin.com/in/shikha-kushwaha-a71977391/'
       },
       {
         name: 'Shaurya Anurag',
