@@ -9,7 +9,7 @@ const teams = [
       {
         name: 'Prashant Kaundal',
         role: 'President',
-        img: '/images/Our Team/Panel/prashant.webp',
+        img: '/images/Our Team/Panel/prashant.jpeg',
         whatsapp: 'https://wa.me/+919317104238'
       },
       {
