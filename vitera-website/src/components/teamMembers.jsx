@@ -21,7 +21,7 @@ const teams = [
       {
         name: 'Amishi Arora',
         role: 'Chairperson',
-        img: '/images/Our Team/Panel/amishi.jpg',
+        img: '/images/Our Team/Panel/amishi.jpeg',
         linkedin: 'https://in.linkedin.com/in/amishi-arora-9a765b40a'
       },
       {
@@ -99,7 +99,7 @@ const teams = [
       {
         name: 'Khushi Kumari',
         role: 'Core Member',
-        img: '/images/Our Team/Tech Team/khushi-kumari.jpg',
+        img: '/images/Our Team/Tech Team/khushi-kumari.jpeg',
         linkedin: 'https://www.linkedin.com/in/khushi-kumari-093677380'
       },
     ],
@@ -303,7 +303,7 @@ const teams = [
       {
         name: 'Vedant Khandelwal',
         role: 'Core Member',
-        img: '/images/Our Team/Event Mgmt Team/vedant-khandelwal.jpg',
+        img: '/images/Our Team/Event Mgmt Team/vedant-khandelwal.jpeg',
         instagram: 'https://www.instagram.com/vedantkhandelwal4444'
       },
       {
@@ -532,7 +532,7 @@ const teams = [
       {
         name: 'Prasham Jain',
         role: 'Core Member',
-        img: '/images/Our Team/Social Media/prasham-jain.jpg',
+        img: '/images/Our Team/Social Media/prasham-jain.jpeg',
         instagram: 'https://www.instagram.com/prasham__parikh'
       },
       {
